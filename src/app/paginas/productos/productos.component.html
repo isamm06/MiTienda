@@ -1,0 +1,30 @@
+
+<div class="card-container">
+  
+  <ng-container *ngIf="Productos && Productos.length">
+    <ng-container *ngFor="let producto of Productos">
+      <div *ngIf="producto.disponibilidad" class="card">
+
+        <div class="contenedorImagen">
+          <img [src]="producto.foto1" alt="no se pudo" class="imagen1">
+          <img [src]="producto.foto2" alt="no se pudo" class="imagen2">
+        </div>
+
+        <div class="card-body micontenedordetexto">
+          <h4>{{producto.nombre}}</h4>
+          <p>{{producto.descripcion}}</p>
+          <p>Precio : {{producto.precio | currency}}</p>
+          <div class="botones">
+            <button type="button" class="btn btn-outline-primary mio" (click)="this.agregarAlCarrito(producto)">
+              <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="add_shopping_cart"></mat-icon>
+            </button>
+            <button type="button" class="btn btn-outline-primary mio" (click)="this.agregarAFavoritos(producto)">
+              <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="star"></mat-icon>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </ng-container>
+  </ng-container>
+</div>

@@ -1,0 +1,71 @@
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  margin: 15px;
+  padding-top: 30px;
+  border-width: 1.5px;
+  border-color: black;
+  border-radius: 10px;
+  align-items: center;
+  height: 550px;
+  width: 350px;
+
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+}
+
+.mio {
+  margin: 5px;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-top: 3px;
+  border-radius: 20px;
+  padding-bottom: 1px;
+}
+
+.contenedorImagen {
+  position: relative;
+  width: 300px;
+  /* Ajusta el tamaño según tus necesidades */
+  height: 350px;
+  overflow: hidden;
+  /* Oculta cualquier desbordamiento */
+  margin-bottom: 20px;
+}
+
+.imagen1,
+.imagen2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  transition: opacity 0.8s ease;
+  /* Añade una transición suave */
+
+}
+
+.imagen2 {
+  opacity: 0;
+  /* Inicialmente oculta */
+}
+
+.contenedorImagen:hover .imagen1 {
+  opacity: 0;
+  /* Oculta la imagen original al pasar el cursor */
+}
+
+.contenedorImagen:hover .imagen2 {
+  opacity: 1;
+  /* Muestra la imagen al pasar el cursor */
+}
+
+.micontenedordetexto{
+  text-align: center;
+}

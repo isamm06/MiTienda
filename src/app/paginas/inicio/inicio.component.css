@@ -1,0 +1,17 @@
+.foto{
+    width: 100%;
+    height: 100%;
+}
+
+.flecha{
+    color: black;
+    resize: 75%;
+    width: 100px;
+    font-size: 50px;
+    height: 100px;
+}
+
+.indicadorcarousel{
+    background-color: black;
+}
+

@@ -1,0 +1,95 @@
+<form [formGroup]="formularioContacto" class="mx-auto">
+    <div style="display: flex; margin-top: 100px; margin-bottom: 100px;">
+        <div style="margin-left: 200px; margin-right: 150px;">
+            <h1>Formulario de contacto</h1>
+            <div class="row g-3 mb-3">
+
+                <div class="col-md-6">
+
+                    <label for="nombre" class="form-label fw-semibold"> Nombre <span
+                            class="text-danger">*</span></label>
+                    <div class="input-group">
+                        <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                        <input id="nombre" formControlName="nombre" class="form-control"
+                            placeholder="Tu nombre completo" type="text">
+                    </div>
+
+                    @if (formularioContacto.get('nombre')?.touched && formularioContacto.get('nombre')?.invalid) {
+                        <div class="text-danger">
+                           El nombre es obligatorio
+                        </div>
+                        }
+                </div>
+
+                <div class="col-md-6">
+
+                    <label for="telefono" class="form-label fw-semibold"> Telefono <span class="text-danger">*</span>
+                    </label>
+                    <div class="input-group">
+                        <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                        <input id="telefono" formControlName="telefono" class="form-control"
+                            placeholder="Ej: +54 9 11 1234 56789" type="text">
+                    </div>
+                    @if (formularioContacto.get('telefono')?.touched && formularioContacto.get('telefono')?.invalid) {
+                        <div class="text-danger">
+                            El telefono es obligatorio
+                        </div>
+                        }
+
+
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="correo" class="form-label fw-semibold"> Correo electronico <span
+                        class="text-danger">*</span>
+                </label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-peron-fill"></i></span>
+                    <input id="correo" formControlName="correo" type="email" class="form-control"
+                        placeholder="ejemplo@correo.com">
+                </div>
+                @if (formularioContacto.get('correo')?.touched && formularioContacto.get('correo')?.invalid) {
+                    <div class="text-danger">
+                        Ingrese un correo valido
+                    </div>
+                    }
+            </div>
+
+            <div class="mb-3">
+                <label for="motivo" class="form-label fw-semibold"> Motivo De Consulta <span class="text-danger">*</span>
+                </label>
+                <select class="form-select" aria-label="Default select example">
+                    <option selected>Motivo</option>
+                    <option value="uno">Reclamo</option>
+                    <option value="dos">Consulta</option>
+                    <option value="tres">Sugerencia</option>
+                </select>
+            </div>
+
+            <div class="mb-3"> 
+                <label for="Mensaje" class="form-label fw-semibold">Mensaje<span class="text-danger">*</span>
+                </label>
+                <div>
+                    <textarea name="textarea" rows="3" cols="500" class="form-control"></textarea>
+                </div>
+            </div>
+            
+            
+            <button type="submit" class="btn btn-primary">Enviar formulario</button>
+        </div>
+        
+        <div style="margin-right: 200px;">
+            <h1>Localizacion de la empresa</h1>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3103.74345285334!2d-67.98822642322554!3d-38.929840898646425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x960a30ef2ee4b6b3%3A0xf60599626c221a60!2sCentro%20Educativo%20Tecnica%20N%C2%BA%2030!5e0!3m2!1sen!2sar!4v1753355910384!5m2!1sen!2sar"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+
+    </div>
+</form>

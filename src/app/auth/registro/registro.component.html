@@ -1,0 +1,111 @@
+<!-- Correo-->
+<form [formGroup]="formularioRegistro">
+    <div class="row ">
+        <div class="col-3">
+
+        </div>
+
+        <div class="col-6">
+            <h1>
+                Formulario De Registro
+            </h1>
+
+
+            <div>
+                <label for="correo" class="form-label fw-semibold"> Correo electronico <span
+                        class="text-danger">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-peron-fill"></i></span>
+                    <input id="correo" formControlName="correo" type="email" class="form-control"
+                        placeholder="ejemplo@correo.com">
+                </div>
+                @if (formularioRegistro.get('correo')?.touched && formularioRegistro.get('correo')?.invalid) {
+                <div class="text-danger">
+                    Ingrese un correo valido
+                </div>
+                }
+            </div>
+
+            <!-- Telefono-->
+            <div>
+                <label for="telefono" class="form-label fw-semibold"> Telefono <span
+                        class="text-danger">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                    <input id="telefono" formControlName="telefono" class="form-control"
+                        placeholder="Ej: +54 9 11 1234 56789" type="text">
+                </div>
+                @if (formularioRegistro.get('telefono')?.touched && formularioRegistro.get('telefono')?.invalid) {
+                <div class="text-danger">
+                    El telefono es obligatorio
+                </div>
+                }
+            </div>
+
+            <!-- Nombre-->
+            <div>
+                <label for="nombre" class="form-label fw-semibold"> Nombre<span class="text-danger">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                    <input id="nombre" formControlName="nombre" class="form-control" placeholder="Tu nombre completo"
+                        type="text">
+                </div>
+                @if (formularioRegistro.get('nombre')?.touched && formularioRegistro.get('nombre')?.invalid) {
+                <div class="text-danger">
+                    El nombre es obligatorio
+                </div>
+                }
+            </div>
+
+
+
+            <!-- COntraseña-->
+            <div>
+                <label for="password" class="form-label fw-semibold">Contraseña<span
+                        class="text-danger">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                    <input id="password" formControlName="password" type="password" class="form-control"  placeholder="Password"
+                        autocomplete="off">
+                </div>
+
+                @if (formularioRegistro.get('password')?.touched && formularioRegistro.get('password')?.invalid) {
+                    <div class="text-danger">
+                        La contraseña es obligatoria
+                    </div>
+                    }
+            </div>
+
+
+            <div>
+                <label for="password2" class="form-label fw-semibold">Ingrese su contraseña nuevamente<span
+                        class="text-danger">*</span></label>
+                <div class="input-group">
+                    <span class="input-group-text"> <i class="bi bi-peron-fill"></i></span>
+                    <input id="password2" formControlName="password2" type="password" class="form-control"  placeholder="Password"
+                        autocomplete="off">
+                </div>
+
+                @if (formularioRegistro.get('password2')?.touched && formularioRegistro.get('password2')?.invalid) {
+                    <div class="text-danger">
+                        La contraseña es obligatoria
+                    </div>
+                    }
+            </div>
+
+            <!--Enviar-->
+            <div style="margin-top: 10px; margin-bottom: 10px;">
+                <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Enviar formulario</button>
+            </div>
+            
+        </div>
+
+
+
+        <div class="col-3">
+
+        </div>
+
+
+    </div>
+</form>

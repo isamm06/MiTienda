@@ -1,0 +1,15 @@
+.mio{
+    margin: 5px;
+    padding-left:25px ;
+    padding-right: 25px;
+    padding-top: 3px;
+    border-radius: 20px;
+    padding-bottom: 1px;
+}
+.caja{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    min-height: 600px;
+}

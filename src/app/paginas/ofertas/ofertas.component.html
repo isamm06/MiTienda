@@ -1,0 +1,22 @@
+
+<div class="card-container">
+    <ng-container *ngIf="Productos && Productos.length">
+      <ng-container *ngFor="let producto of Productos">
+        <div *ngIf="producto.disponibilidad" class="card">
+          <h2>{{producto.nombre}}</h2>
+          <p>{{producto.descripcion}}</p>
+          <p class="precio-viejo">Precio Viejo: {{producto.precio | currency}}</p>
+          <p>Ahora: $5,000.00</p>
+          <input type="number" class="cantidad" min="0" max="50">
+          <div class="botones">
+            <button type="button" class="btn btn-outline-primary mio">
+              <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="add_shopping_cart"></mat-icon>
+            </button>
+            <button type="button" class="btn btn-outline-primary mio">
+              <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="remove_shopping_cart"></mat-icon>
+            </button>
+          </div>
+        </div>
+      </ng-container>
+    </ng-container>
+  </div>
